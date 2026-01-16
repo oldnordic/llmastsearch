@@ -1,0 +1,22 @@
+# Build artifacts
+/target/
+*.rlib
+*.rmeta
+
+# Binary
+llmastsearch
+
+# Local-only files
+.planning/
+.claude/
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

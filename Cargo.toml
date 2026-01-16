@@ -1,0 +1,31 @@
+[package]
+name = "llmastsearch"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic AST queries with LLM-optimized JSON output"
+license = "GPL-3.0-only"
+authors = ["llmastsearch contributors"]
+keywords = ["ast", "cli", "llm", "code-search", "tree-sitter"]
+repository = "https://github.com/yourusername/llmastsearch"
+
+[dependencies]
+anyhow = "1.0"  # Error handling
+clap = { version = "4.5", features = ["derive"] }  # CLI argument parsing
+glob = "0.3"  # Glob pattern matching
+serde = { version = "1.0", features = ["derive"] }  # JSON serialization
+serde_json = "1.0"  # JSON output
+tree-sitter = "0.22"  # AST parsing
+tree-sitter-c = "0.21"  # C language grammar
+tree-sitter-cpp = "0.21"  # C++ language grammar
+tree-sitter-java = "0.21"  # Java language grammar
+tree-sitter-javascript = "0.21"  # JavaScript language grammar
+tree-sitter-python = "0.21"  # Python language grammar
+tree-sitter-rust = "0.21"  # Rust language grammar
+tree-sitter-typescript = "0.21"  # TypeScript language grammar
+uuid = { version = "1.6", features = ["v4", "serde"] }  # execution/match IDs
+walkdir = "2.4"  # Directory walking
+
+[dev-dependencies]
+assert_cmd = "2.0"  # CLI integration testing
+predicates = "3.0"  # Output validation
+tempfile = "3.4"  # Temporary test directories
